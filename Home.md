@@ -47,4 +47,6 @@
 ## 📥 Try it now
 
 ```bash
-pip install nrobo
+pip install nrobo # Will install nrobo 
+nrobo --init # initialize nrobo
+nrobo # run sample test suite and tests
