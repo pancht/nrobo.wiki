@@ -11,20 +11,6 @@
 
 <hr>
 
-<h2>🚀 Features</h2>
-<ul>
-  <li><b>PyTest-Powered Engine</b> – built on the robust Pytest foundation</li>
-  <li><b>Modular Architecture</b> – decoupled loader, executor, and reporter components</li>
-  <li><b>YAML-Based Test Suites</b> – easy to read and write tests</li>
-  <li><b>Browser Automation</b> – Chrome, Firefox, Edge, Grid support via Selenium</li>
-  <li><b>Allure + HTML Reporting</b> – built-in with screenshots and logs</li>
-  <li><b>Data-Driven Testing</b> – reuse test logic across datasets</li>
-  <li><b>Security Scanned</b> – integrates Bandit and pip-audit</li>
-  <li><b>CI/CD Friendly</b> – ready for GitHub Actions pipelines</li>
-</ul>
-
-<hr>
-
 <h2>🔧 Local Development Setup (macOS)</h2>
 
 <ol>
